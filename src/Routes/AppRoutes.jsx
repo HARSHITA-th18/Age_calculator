@@ -4,7 +4,7 @@ import Login from "../Pages/Login";
 import Register from "../Pages/Register";
 import AgeCalculator from "../Pages/AgeCalculator";
 import Dashboard from "../Pages/Dashboard";
-import ProtectedRoute from "../Components/ProtectedRoute";
+import ProtectedRoute from "../components/ProtectedRoute";
 
 
 

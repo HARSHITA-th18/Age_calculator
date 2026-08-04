@@ -1,6 +1,6 @@
 import { useContext } from "react";
 import { useNavigate } from "react-router-dom";
-import Button from "../components/Button";
+import Button from "../Components/Button";
 import { AuthContext } from "../Context/AuthContext";
 
 export default function Dashboard() {

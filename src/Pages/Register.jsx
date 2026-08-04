@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from "react";
-import Input from "../components/Input";
-import Button from "../components/Button";
+import Input from "../Components/Input";
+import Button from "../Components/Button";
 import { useNavigate } from "react-router-dom";
 import validator from "validator";
 
